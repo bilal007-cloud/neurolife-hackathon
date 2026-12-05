@@ -13,4 +13,11 @@ curl -sf "$API/v1/brain?tz=480" -H "Authorization: Bearer $TOKEN" -o "$OUT/brain
 echo "Saved demo data: $(ls "$OUT" | tr '\n' ' ')"
 cd "$ROOT/apps/mobile"
 EXPO_PUBLIC_STATIC_DEMO=1 npx expo export --platform web --output-dir dist-static
+# Netlify skips folders named node_modules, so move Expo's bundled fonts/icons to assets/nm.
+if [ -d dist-static/assets/node_modules ]; then
+  mv dist-static/assets/node_modules dist-static/assets/nm
+  grep -rl "/assets/node_modules/" dist-static/_expo dist-static/index.html | while read -r f; do
+    sed -i.bak 's#/assets/node_modules/#/assets/nm/#g' "$f" && rm -f "$f.bak"
+  done
+fi
 echo "Static site ready: apps/mobile/dist-static"

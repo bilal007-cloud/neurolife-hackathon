@@ -7,6 +7,8 @@
 <meta name="description" content="A brain-map keepsake made print-ready with Hi3D." />
 <link rel="icon" href="/favicon.ico" />
 <!-- 3D viewer: Google's <model-viewer> (Apache 2.0), loaded from jsDelivr. -->
+<!-- The keepsake GLB is meshopt-compressed: tell the viewer where its decoder lives (must come before the viewer script). -->
+<script>self.ModelViewerElement = { meshoptDecoderLocation: 'https://cdn.jsdelivr.net/npm/meshoptimizer@0.21.0/meshopt_decoder.js' };</script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
 <script>
   /* ---------- Edit these after you generate the model with Hi3D ---------- */
@@ -95,7 +97,7 @@
     if (k.hi3dShare) { var s = document.getElementById('share'); s.href = k.hi3dShare; s.hidden = false; }
     var showEmpty = function () { document.getElementById('empty').style.display = 'flex'; document.getElementById('dl').hidden = true; };
     // Check the model file exists before handing it to the viewer.
-    fetch(k.model, { cache: 'force-cache' }).then(function (r) {
+    fetch(k.model, { cache: 'no-cache' }).then(function (r) {
       var type = r.headers.get('content-type') || '';
       if (!r.ok || type.indexOf('text/html') === 0) return showEmpty();   // the server falls back to index.html when a file is missing
       mv.src = k.model;
