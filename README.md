@@ -1,3 +1,14 @@
+---
+title: NeuroLife 3D Brain Map
+emoji: 🧠
+colorFrom: indigo
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+short_description: Brain-health check-ins as a living 3D brain map
+---
+
 # NeuroLife: full prototype (v0.9, phases 0 to 9)
 
 > "Your brain-health companion, in your language."

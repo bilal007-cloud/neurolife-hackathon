@@ -14,3 +14,4 @@ apps/mobile/web-build/
 .DS_Store
 # never commit real patient data
 data/real/
+apps/mobile/dist-static/
