@@ -1,0 +1,26 @@
+{
+  "id": "lancet_factors",
+  "title": "Modifiable risk factors for dementia",
+  "kind": "general",
+  "sources": [
+    {
+      "name": "Lancet Commission on dementia prevention, intervention and care (2024)",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01296-0/fulltext"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "body": "The 2024 Lancet Commission estimated that nearly half of dementia cases worldwide might be prevented or delayed by addressing 14 modifiable risk factors across life. These are less education, hearing loss, high LDL cholesterol, depression, traumatic brain injury, physical inactivity, diabetes, smoking, high blood pressure, obesity, excessive alcohol, social isolation, air pollution and untreated vision loss. Many of these can be tracked through routine health checks and everyday habits."
+    },
+    "ms": {
+      "body": "Suruhanjaya Lancet 2024 menganggarkan hampir separuh kes demensia di seluruh dunia mungkin boleh dicegah atau dilambatkan dengan menangani 14 faktor risiko yang boleh diubah sepanjang hayat. Faktor ini ialah pendidikan rendah, kehilangan pendengaran, kolesterol LDL tinggi, kemurungan, kecederaan otak, kurang aktif, diabetes, merokok, tekanan darah tinggi, obesiti, alkohol berlebihan, pengasingan sosial, pencemaran udara dan masalah penglihatan yang tidak dirawat."
+    },
+    "ur": {
+      "body": "2024 کے لینسٹ کمیشن کا اندازہ ہے کہ دنیا بھر میں ڈیمنشیا کے تقریباً آدھے کیسز کو زندگی بھر 14 قابلِ تبدیل خطرات پر توجہ دے کر روکا یا مؤخر کیا جا سکتا ہے۔ ان میں کم تعلیم، سماعت کی کمی، زیادہ LDL کولیسٹرول، ڈپریشن، دماغی چوٹ، جسمانی سستی، ذیابیطس، سگریٹ نوشی، ہائی بلڈ پریشر، موٹاپا، زیادہ الکحل، سماجی تنہائی، فضائی آلودگی اور بینائی کی غیر علاج شدہ کمی شامل ہیں۔"
+    }
+  }
+}

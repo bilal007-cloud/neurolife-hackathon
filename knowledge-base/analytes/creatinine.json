@@ -1,0 +1,59 @@
+{
+  "id": "creatinine",
+  "title": "Creatinine",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Creatinine Test",
+      "url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Creatinine is a waste product from muscles that your kidneys filter out of the blood. It helps show how well your kidneys work.",
+      "high": "A high creatinine can mean the kidneys are not filtering as well as they should. Dehydration, some medicines and a lot of muscle or meat can also raise it.",
+      "low": "A low creatinine is often due to low muscle mass and is usually not a concern on its own.",
+      "brain": "Kidney health and blood vessel health go together. Conditions that strain the kidneys, such as high blood pressure and diabetes, also affect the brain.",
+      "actions": [
+        "Drink enough water unless your doctor has told you to limit fluids.",
+        "Ask before using painkillers like ibuprofen regularly, as they can strain the kidneys."
+      ],
+      "questions": [
+        "What is my eGFR and is my kidney function stable?",
+        "Should my blood pressure or medicines be reviewed?"
+      ]
+    },
+    "ms": {
+      "about": "Kreatinin ialah bahan buangan daripada otot yang ditapis keluar dari darah oleh buah pinggang. Ia membantu menunjukkan sejauh mana buah pinggang berfungsi.",
+      "high": "Kreatinin yang tinggi boleh bermakna buah pinggang tidak menapis sebaik yang sepatutnya. Dehidrasi, sesetengah ubat dan banyak otot atau daging juga boleh meningkatkannya.",
+      "low": "Kreatinin yang rendah sering disebabkan oleh jisim otot yang rendah dan biasanya tidak membimbangkan dengan sendirinya.",
+      "brain": "Kesihatan buah pinggang dan saluran darah berjalan seiring. Keadaan yang membebankan buah pinggang, seperti tekanan darah tinggi dan diabetes, turut menjejaskan otak.",
+      "actions": [
+        "Minum air secukupnya melainkan doktor menyuruh anda menghadkan cecair.",
+        "Tanya dahulu sebelum kerap menggunakan ubat tahan sakit seperti ibuprofen, kerana ia boleh membebankan buah pinggang."
+      ],
+      "questions": [
+        "Berapakah eGFR saya dan adakah fungsi buah pinggang saya stabil?",
+        "Perlukah tekanan darah atau ubat saya disemak?"
+      ]
+    },
+    "ur": {
+      "about": "کریٹینن پٹھوں سے بننے والا فضلہ ہے جسے گردے خون سے صاف کرتے ہیں۔ یہ بتاتا ہے کہ گردے کتنا اچھا کام کر رہے ہیں۔",
+      "high": "زیادہ کریٹینن کا مطلب ہو سکتا ہے کہ گردے ٹھیک سے صفائی نہیں کر رہے۔ پانی کی کمی، کچھ دوائیں اور زیادہ پٹھے یا گوشت بھی اسے بڑھا سکتے ہیں۔",
+      "low": "کم کریٹینن اکثر کم پٹھوں کی وجہ سے ہوتا ہے اور عام طور پر اکیلے پریشانی کی بات نہیں۔",
+      "brain": "گردوں اور خون کی نالیوں کی صحت ساتھ ساتھ چلتی ہے۔ ہائی بلڈ پریشر اور ذیابیطس جیسی حالتیں جو گردوں پر بوجھ ڈالتی ہیں، دماغ پر بھی اثر ڈالتی ہیں۔",
+      "actions": [
+        "کافی پانی پئیں، سوائے اس کے کہ ڈاکٹر نے پانی کم کرنے کو کہا ہو۔",
+        "آئبوپروفین جیسی درد کش دوائیں باقاعدگی سے لینے سے پہلے پوچھیں، کیونکہ یہ گردوں پر بوجھ ڈال سکتی ہیں۔"
+      ],
+      "questions": [
+        "میرا eGFR کیا ہے اور کیا میرے گردوں کا کام مستحکم ہے؟",
+        "کیا میرے بلڈ پریشر یا دواؤں کا جائزہ لینا چاہیے؟"
+      ]
+    }
+  }
+}

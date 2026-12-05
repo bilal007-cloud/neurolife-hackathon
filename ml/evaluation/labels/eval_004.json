@@ -1,0 +1,42 @@
+{
+  "file": "eval_004.pdf",
+  "collected_on": "2025-11-09",
+  "values": [
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 384.5,
+      "unit": "pmol/L",
+      "range": "147.6 - 664.2"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 68.0,
+      "unit": "mg/dL",
+      "range": "< 200"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 1.4,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 6.0,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "sodium",
+      "value": 106.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 82.0,
+      "unit": "mg/dL",
+      "range": "70 - 99"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "sodium",
+  "title": "Sodium",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Sodium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/sodium-blood-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Sodium is a mineral that controls the balance of water in your body and helps nerves and muscles work.",
+      "high": "High sodium usually means the body is short of water, for example from not drinking enough, fever or diarrhoea.",
+      "low": "Low sodium can cause headache, tiredness, nausea and confusion, especially in older adults. Some water pills and antidepressants can lower it. Very low levels need urgent care.",
+      "brain": "The brain is sensitive to sodium changes. Low sodium is a common and reversible cause of confusion and falls in older people.",
+      "actions": [
+        "Drink fluids steadily through the day, but avoid drinking very large amounts quickly.",
+        "Bring all your medicines to your appointment so they can be reviewed."
+      ],
+      "questions": [
+        "Could my medicines be affecting my sodium level?",
+        "How soon should this be re-checked?"
+      ]
+    },
+    "ms": {
+      "about": "Natrium ialah mineral yang mengawal keseimbangan air dalam badan dan membantu saraf serta otot berfungsi.",
+      "high": "Natrium yang tinggi biasanya bermakna badan kekurangan air, contohnya kerana kurang minum, demam atau cirit-birit.",
+      "low": "Natrium yang rendah boleh menyebabkan sakit kepala, keletihan, loya dan keliru, terutamanya dalam kalangan warga emas. Sesetengah ubat air dan antidepresan boleh menurunkannya. Tahap yang sangat rendah memerlukan rawatan segera.",
+      "brain": "Otak sensitif terhadap perubahan natrium. Natrium yang rendah ialah punca keliru dan jatuh yang biasa dan boleh dipulihkan dalam kalangan warga emas.",
+      "actions": [
+        "Minum cecair secara berterusan sepanjang hari, tetapi elakkan minum terlalu banyak dengan cepat.",
+        "Bawa semua ubat anda ke temu janji supaya boleh disemak."
+      ],
+      "questions": [
+        "Adakah ubat saya mungkin menjejaskan tahap natrium saya?",
+        "Bilakah ini perlu diperiksa semula?"
+      ]
+    },
+    "ur": {
+      "about": "سوڈیم ایک معدنیات ہے جو جسم میں پانی کے توازن کو قابو میں رکھتی ہے اور اعصاب اور پٹھوں کو کام کرنے میں مدد دیتی ہے۔",
+      "high": "زیادہ سوڈیم کا عام طور پر مطلب ہے کہ جسم میں پانی کی کمی ہے، مثلاً کم پانی پینے، بخار یا دست کی وجہ سے۔",
+      "low": "کم سوڈیم سے سر درد، تھکاوٹ، متلی اور الجھن ہو سکتی ہے، خاص طور پر بزرگوں میں۔ کچھ پیشاب آور اور ڈپریشن کی دوائیں اسے کم کر سکتی ہیں۔ بہت کم سطح پر فوری علاج ضروری ہے۔",
+      "brain": "دماغ سوڈیم کی تبدیلیوں کے لیے حساس ہے۔ کم سوڈیم بزرگوں میں الجھن اور گرنے کی ایک عام اور قابلِ علاج وجہ ہے۔",
+      "actions": [
+        "دن بھر وقفے وقفے سے پانی پئیں، لیکن بہت زیادہ پانی تیزی سے پینے سے گریز کریں۔",
+        "اپنی تمام دوائیں ملاقات پر ساتھ لائیں تاکہ ان کا جائزہ لیا جا سکے۔"
+      ],
+      "questions": [
+        "کیا میری دوائیں میرے سوڈیم پر اثر ڈال رہی ہیں؟",
+        "اسے کتنی جلدی دوبارہ چیک کرنا چاہیے؟"
+      ]
+    }
+  }
+}

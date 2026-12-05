@@ -1,0 +1,84 @@
+{
+  "file": "eval_002.pdf",
+  "collected_on": "2026-04-05",
+  "values": [
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 255.0,
+      "unit": "mg/dL",
+      "range": "< 200"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 3.3,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 332.0,
+      "unit": "nmol/L",
+      "range": "74.9 - 249.6"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 11.3,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "hemoglobin",
+      "value": 165.0,
+      "unit": "g/L",
+      "range": "120 - 155"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 1.53,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 69.0,
+      "unit": "mg/dL",
+      "range": "70 - 99"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 4.2,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 90.0,
+      "unit": "mg/dL",
+      "range": "> 40"
+    },
+    {
+      "analyte_key": "alt",
+      "value": 34.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 5.16,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 125.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 47.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "urgent_care",
+  "title": "When a result needs urgent attention",
+  "kind": "general",
+  "sources": [
+    {
+      "name": "MedlinePlus: Understanding Your Lab Test Results",
+      "url": "https://medlineplus.gov/lab-tests/understanding-your-lab-test-results/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "body": "Some lab values are far enough outside the normal range that they need prompt medical attention, often called critical values. Labs usually phone the doctor directly about these. If a report shows a critical value, contact your doctor or a clinic today. If you feel very unwell, have chest pain, severe weakness, confusion or trouble breathing, go to the emergency department."
+    },
+    "ms": {
+      "body": "Sesetengah nilai makmal cukup jauh di luar julat normal sehingga memerlukan perhatian perubatan segera, sering dipanggil nilai kritikal. Jika laporan menunjukkan nilai kritikal, hubungi doktor atau klinik hari ini. Jika anda berasa sangat tidak sihat, sakit dada, sangat lemah, keliru atau sukar bernafas, pergi ke jabatan kecemasan."
+    },
+    "ur": {
+      "body": "لیب کی کچھ قدریں نارمل حد سے اتنی دور ہوتی ہیں کہ انہیں فوری طبی توجہ چاہیے، جنہیں اکثر کریٹیکل ویلیوز کہا جاتا ہے۔ اگر رپورٹ میں کریٹیکل ویلیو ہو تو آج ہی اپنے ڈاکٹر یا کلینک سے رابطہ کریں۔ اگر آپ کی طبیعت بہت خراب ہو، سینے میں درد، شدید کمزوری، الجھن یا سانس لینے میں دشواری ہو تو ایمرجنسی جائیں۔"
+    }
+  }
+}

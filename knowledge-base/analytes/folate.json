@@ -1,0 +1,59 @@
+{
+  "id": "folate",
+  "title": "Folate",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Folic Acid Test",
+      "url": "https://medlineplus.gov/lab-tests/folic-acid-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Folate is a B vitamin that the body needs to make healthy cells, including red blood cells.",
+      "high": "High folate is usually due to supplements or fortified foods and is rarely a concern by itself.",
+      "low": "Low folate can cause tiredness and a type of anaemia. Poor diet, heavy alcohol use and some medicines can lower it.",
+      "brain": "Folate works with vitamin B12 in the nervous system. Doctors often check both when looking at memory or mood changes.",
+      "actions": [
+        "Eat leafy greens, beans, lentils, citrus fruit and fortified grains.",
+        "Ask whether your B12 should be checked before taking folic acid."
+      ],
+      "questions": [
+        "Is my diet enough or do I need a supplement?",
+        "Should my B12 be checked at the same time?"
+      ]
+    },
+    "ms": {
+      "about": "Folat ialah vitamin B yang diperlukan badan untuk menghasilkan sel yang sihat, termasuk sel darah merah.",
+      "high": "Folat yang tinggi biasanya disebabkan oleh suplemen atau makanan diperkaya dan jarang membimbangkan dengan sendirinya.",
+      "low": "Folat yang rendah boleh menyebabkan keletihan dan sejenis anemia. Diet yang lemah, pengambilan alkohol yang banyak dan sesetengah ubat boleh menurunkannya.",
+      "brain": "Folat bekerja bersama vitamin B12 dalam sistem saraf. Doktor sering memeriksa kedua-duanya apabila melihat perubahan ingatan atau mood.",
+      "actions": [
+        "Makan sayur berdaun hijau, kekacang, lentil, buah sitrus dan bijirin diperkaya.",
+        "Tanya sama ada B12 anda perlu diperiksa sebelum mengambil asid folik."
+      ],
+      "questions": [
+        "Adakah diet saya mencukupi atau saya perlukan suplemen?",
+        "Perlukah B12 saya diperiksa pada masa yang sama?"
+      ]
+    },
+    "ur": {
+      "about": "فولیٹ ایک B وٹامن ہے جو جسم کو صحت مند خلیے، بشمول خون کے سرخ خلیے، بنانے کے لیے چاہیے۔",
+      "high": "زیادہ فولیٹ عام طور پر سپلیمنٹس یا فورٹیفائیڈ غذاؤں کی وجہ سے ہوتا ہے اور اکیلے شاذ و نادر ہی پریشانی کی بات ہے۔",
+      "low": "کم فولیٹ سے تھکاوٹ اور خون کی کمی کی ایک قسم ہو سکتی ہے۔ ناقص غذا، زیادہ الکحل اور کچھ دوائیں اسے کم کر سکتی ہیں۔",
+      "brain": "فولیٹ اعصابی نظام میں وٹامن B12 کے ساتھ کام کرتا ہے۔ یادداشت یا موڈ میں تبدیلی دیکھتے وقت ڈاکٹر اکثر دونوں کی جانچ کرتے ہیں۔",
+      "actions": [
+        "پتوں والی سبزیاں، دالیں، کھٹے پھل اور فورٹیفائیڈ اناج کھائیں۔",
+        "پوچھیں کہ فولک ایسڈ لینے سے پہلے B12 کی جانچ ضروری ہے یا نہیں۔"
+      ],
+      "questions": [
+        "کیا میری غذا کافی ہے یا مجھے سپلیمنٹ چاہیے؟",
+        "کیا میرے B12 کی بھی ساتھ جانچ ہونی چاہیے؟"
+      ]
+    }
+  }
+}

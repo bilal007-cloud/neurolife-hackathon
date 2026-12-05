@@ -1,0 +1,59 @@
+{
+  "id": "hemoglobin",
+  "title": "Hemoglobin",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Hemoglobin Test",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Hemoglobin is the protein in red blood cells that carries oxygen around your body, including to your brain. Normal ranges differ for women and men.",
+      "high": "A high hemoglobin can happen with dehydration, smoking, living at high altitude or some lung and blood conditions.",
+      "low": "A low hemoglobin means anaemia. It can cause tiredness, breathlessness and difficulty concentrating. Common causes include low iron, B12 or folate, or blood loss.",
+      "brain": "The brain needs a steady supply of oxygen. Anaemia can make it harder to focus and has been linked to a higher risk of cognitive decline in older adults.",
+      "actions": [
+        "Include iron-rich foods such as lean meat, beans, lentils and leafy greens, with vitamin C to help absorption.",
+        "Ask your doctor to find the cause before taking iron tablets."
+      ],
+      "questions": [
+        "What is causing my low or high hemoglobin?",
+        "Do I need iron, B12 or folate tests?"
+      ]
+    },
+    "ms": {
+      "about": "Hemoglobin ialah protein dalam sel darah merah yang membawa oksigen ke seluruh badan, termasuk ke otak. Julat normal berbeza bagi wanita dan lelaki.",
+      "high": "Hemoglobin yang tinggi boleh berlaku akibat dehidrasi, merokok, tinggal di kawasan tinggi atau sesetengah penyakit paru-paru dan darah.",
+      "low": "Hemoglobin yang rendah bermakna anemia. Ia boleh menyebabkan keletihan, sesak nafas dan sukar menumpukan perhatian. Punca biasa termasuk kekurangan zat besi, B12 atau folat, atau kehilangan darah.",
+      "brain": "Otak memerlukan bekalan oksigen yang berterusan. Anemia boleh menyukarkan tumpuan dan telah dikaitkan dengan risiko penurunan kognitif yang lebih tinggi dalam kalangan warga emas.",
+      "actions": [
+        "Masukkan makanan kaya zat besi seperti daging tanpa lemak, kekacang, lentil dan sayur hijau, bersama vitamin C untuk membantu penyerapan.",
+        "Minta doktor mencari puncanya sebelum mengambil pil zat besi."
+      ],
+      "questions": [
+        "Apakah punca hemoglobin saya rendah atau tinggi?",
+        "Perlukah saya ujian zat besi, B12 atau folat?"
+      ]
+    },
+    "ur": {
+      "about": "ہیموگلوبن خون کے سرخ خلیوں میں موجود پروٹین ہے جو جسم بشمول دماغ تک آکسیجن پہنچاتا ہے۔ عورتوں اور مردوں کی نارمل حد مختلف ہوتی ہے۔",
+      "high": "زیادہ ہیموگلوبن پانی کی کمی، سگریٹ نوشی، بلند مقامات پر رہنے یا پھیپھڑوں اور خون کی کچھ بیماریوں سے ہو سکتا ہے۔",
+      "low": "کم ہیموگلوبن کا مطلب خون کی کمی (انیمیا) ہے۔ اس سے تھکاوٹ، سانس پھولنا اور توجہ میں مشکل ہو سکتی ہے۔ عام وجوہات میں آئرن، B12 یا فولیٹ کی کمی یا خون بہنا شامل ہیں۔",
+      "brain": "دماغ کو آکسیجن کی مسلسل فراہمی چاہیے۔ خون کی کمی توجہ کو مشکل بنا سکتی ہے اور بزرگوں میں ذہنی کمزوری کے زیادہ خطرے سے جڑی پائی گئی ہے۔",
+      "actions": [
+        "آئرن والی غذائیں جیسے کم چکنائی والا گوشت، دالیں اور ہری سبزیاں وٹامن C کے ساتھ لیں تاکہ جذب بہتر ہو۔",
+        "آئرن کی گولیاں لینے سے پہلے ڈاکٹر سے وجہ معلوم کروائیں۔"
+      ],
+      "questions": [
+        "میرا ہیموگلوبن کم یا زیادہ ہونے کی وجہ کیا ہے؟",
+        "کیا مجھے آئرن، B12 یا فولیٹ کے ٹیسٹ کروانے چاہییں؟"
+      ]
+    }
+  }
+}

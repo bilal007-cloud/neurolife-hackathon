@@ -1,0 +1,60 @@
+{
+  "file": "eval_012.pdf",
+  "collected_on": "2025-11-27",
+  "values": [
+    {
+      "analyte_key": "alt",
+      "value": 55.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 3.6,
+      "unit": "mmol/L",
+      "range": "< 2.6"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 85.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 2.19,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 20.4,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 242.1,
+      "unit": "nmol/L",
+      "range": "74.9 - 249.6"
+    },
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 593.0,
+      "unit": "pg/mL",
+      "range": "200 - 900"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 72.0,
+      "unit": "umol/L",
+      "range": "53 - 97"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 0.9,
+      "unit": "mmol/L",
+      "range": "> 1.0"
+    }
+  ]
+}

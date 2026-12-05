@@ -1,0 +1,59 @@
+{
+  "id": "vitamin_b12",
+  "title": "Vitamin B12",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Vitamin B12 helps your body make red blood cells and keeps nerves and the brain working well.",
+      "high": "A high B12 level is usually not harmful and is often due to supplements. Your doctor may look into it if you are not taking any.",
+      "low": "Low B12 can cause tiredness, numbness or tingling, low mood and memory or thinking problems. It is more common in older adults, vegetarians and people taking metformin or acid-reducing medicines.",
+      "brain": "B12 deficiency is one of the treatable causes of memory problems, which is why doctors often check it when someone has thinking difficulties.",
+      "actions": [
+        "Include B12 sources such as eggs, dairy, fish, meat or fortified foods.",
+        "Ask your doctor before starting supplements or injections."
+      ],
+      "questions": [
+        "Could low B12 explain any of my symptoms?",
+        "Do I need tablets or injections, and when should we re-test?"
+      ]
+    },
+    "ms": {
+      "about": "Vitamin B12 membantu badan menghasilkan sel darah merah dan memastikan saraf serta otak berfungsi dengan baik.",
+      "high": "Tahap B12 yang tinggi biasanya tidak berbahaya dan sering disebabkan oleh suplemen. Doktor mungkin menyiasat jika anda tidak mengambil sebarang suplemen.",
+      "low": "B12 yang rendah boleh menyebabkan keletihan, kebas atau kesemutan, mood rendah serta masalah ingatan atau pemikiran. Ia lebih biasa dalam kalangan warga emas, vegetarian dan mereka yang mengambil metformin atau ubat pengurang asid.",
+      "brain": "Kekurangan B12 ialah salah satu punca masalah ingatan yang boleh dirawat, sebab itulah doktor sering memeriksanya apabila seseorang mengalami kesukaran berfikir.",
+      "actions": [
+        "Masukkan sumber B12 seperti telur, tenusu, ikan, daging atau makanan diperkaya.",
+        "Tanya doktor sebelum memulakan suplemen atau suntikan."
+      ],
+      "questions": [
+        "Bolehkah B12 yang rendah menjelaskan simptom saya?",
+        "Perlukah saya pil atau suntikan, dan bilakah kita perlu uji semula?"
+      ]
+    },
+    "ur": {
+      "about": "وٹامن B12 جسم کو خون کے سرخ خلیے بنانے میں مدد دیتا ہے اور اعصاب اور دماغ کو ٹھیک کام کرنے میں مدد کرتا ہے۔",
+      "high": "زیادہ B12 عام طور پر نقصان دہ نہیں اور اکثر سپلیمنٹس کی وجہ سے ہوتا ہے۔ اگر آپ کوئی سپلیمنٹ نہیں لے رہے تو ڈاکٹر اس کی وجہ دیکھ سکتا ہے۔",
+      "low": "کم B12 سے تھکاوٹ، سن پن یا جھنجھناہٹ، اداسی اور یادداشت یا سوچنے میں مشکل ہو سکتی ہے۔ یہ بزرگوں، سبزی خوروں اور میٹفارمن یا تیزابیت کم کرنے والی دوائیں لینے والوں میں زیادہ عام ہے۔",
+      "brain": "B12 کی کمی یادداشت کے مسائل کی ان وجوہات میں سے ہے جن کا علاج ممکن ہے، اسی لیے سوچنے میں مشکل ہونے پر ڈاکٹر اکثر اس کی جانچ کرتے ہیں۔",
+      "actions": [
+        "انڈے، دودھ، مچھلی، گوشت یا فورٹیفائیڈ غذائیں جیسے B12 کے ذرائع شامل کریں۔",
+        "سپلیمنٹ یا انجکشن شروع کرنے سے پہلے ڈاکٹر سے پوچھیں۔"
+      ],
+      "questions": [
+        "کیا کم B12 میری کسی علامت کی وجہ ہو سکتا ہے؟",
+        "کیا مجھے گولیاں یا انجکشن چاہییں، اور دوبارہ ٹیسٹ کب کروانا ہے؟"
+      ]
+    }
+  }
+}

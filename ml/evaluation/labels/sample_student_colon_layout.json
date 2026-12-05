@@ -1,0 +1,54 @@
+{
+  "file": "sample_student_colon_layout.pdf",
+  "collected_on": "2026-10-15",
+  "values": [
+    {
+      "analyte_key": "vitamin_d",
+      "value": 34.9,
+      "unit": "nmol/L",
+      "range": "74.9 - 249.6"
+    },
+    {
+      "analyte_key": "hemoglobin",
+      "value": 13.1,
+      "unit": "g/dL",
+      "range": "12.0 - 15.5"
+    },
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 302.6,
+      "unit": "pmol/L",
+      "range": "147.6 - 664.2"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 1.6,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 86.0,
+      "unit": "mg/dL",
+      "range": "70 - 99"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 168.0,
+      "unit": "mg/dL",
+      "range": "< 200"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 92.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 58.0,
+      "unit": "mg/dL",
+      "range": "> 40"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+services/api/var/
+services/api/.env
+# node / expo
+node_modules/
+apps/mobile/.expo/
+apps/mobile/dist/
+apps/mobile/web-build/
+*.log
+.DS_Store
+# never commit real patient data
+data/real/

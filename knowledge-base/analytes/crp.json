@@ -1,0 +1,59 @@
+{
+  "id": "crp",
+  "title": "C-reactive protein (CRP)",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: C-Reactive Protein (CRP) Test",
+      "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "CRP is a protein the liver makes when there is inflammation in the body.",
+      "high": "A high CRP shows inflammation somewhere in the body. Infections and injuries are common causes, and it often settles once they pass. Persistently raised CRP is looked into further.",
+      "low": "A low CRP is normal and means little inflammation.",
+      "brain": "Long-term inflammation is being studied as one way that heart, metabolic and brain health are linked.",
+      "actions": [
+        "Mention any recent infection, injury or illness to your doctor.",
+        "Regular activity, good sleep and not smoking can help lower long-term inflammation."
+      ],
+      "questions": [
+        "Could a recent illness explain this result?",
+        "Should CRP be repeated once I feel well?"
+      ]
+    },
+    "ms": {
+      "about": "CRP ialah protein yang dihasilkan oleh hati apabila terdapat keradangan dalam badan.",
+      "high": "CRP yang tinggi menunjukkan keradangan di suatu tempat dalam badan. Jangkitan dan kecederaan ialah punca biasa, dan ia sering reda selepas itu. CRP yang kekal tinggi akan disiasat lanjut.",
+      "low": "CRP yang rendah adalah normal dan bermakna keradangan yang sedikit.",
+      "brain": "Keradangan jangka panjang sedang dikaji sebagai salah satu cara kesihatan jantung, metabolik dan otak saling berkait.",
+      "actions": [
+        "Beritahu doktor tentang sebarang jangkitan, kecederaan atau penyakit baru-baru ini.",
+        "Aktiviti yang kerap, tidur yang baik dan tidak merokok boleh membantu mengurangkan keradangan jangka panjang."
+      ],
+      "questions": [
+        "Bolehkah penyakit baru-baru ini menjelaskan keputusan ini?",
+        "Perlukah CRP diulang apabila saya sudah sihat?"
+      ]
+    },
+    "ur": {
+      "about": "CRP ایک پروٹین ہے جو جسم میں سوزش ہونے پر جگر بناتا ہے۔",
+      "high": "زیادہ CRP جسم میں کہیں سوزش کو ظاہر کرتا ہے۔ انفیکشن اور چوٹیں عام وجوہات ہیں، اور یہ اکثر ان کے ٹھیک ہونے پر کم ہو جاتا ہے۔ مسلسل زیادہ CRP کی مزید جانچ کی جاتی ہے۔",
+      "low": "کم CRP نارمل ہے اور اس کا مطلب ہے کم سوزش۔",
+      "brain": "طویل مدتی سوزش پر اس حوالے سے تحقیق ہو رہی ہے کہ دل، میٹابولزم اور دماغ کی صحت آپس میں کیسے جڑی ہیں۔",
+      "actions": [
+        "ڈاکٹر کو حالیہ انفیکشن، چوٹ یا بیماری کے بارے میں بتائیں۔",
+        "باقاعدہ جسمانی سرگرمی، اچھی نیند اور سگریٹ نوشی سے پرہیز طویل مدتی سوزش کم کرنے میں مدد کر سکتے ہیں۔"
+      ],
+      "questions": [
+        "کیا حالیہ بیماری اس نتیجے کی وجہ ہو سکتی ہے؟",
+        "کیا طبیعت ٹھیک ہونے پر CRP دوبارہ کروانا چاہیے؟"
+      ]
+    }
+  }
+}

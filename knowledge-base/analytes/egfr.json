@@ -1,0 +1,59 @@
+{
+  "id": "egfr",
+  "title": "eGFR (kidney filtration)",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Glomerular Filtration Rate (GFR) Test",
+      "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "eGFR estimates how much blood your kidneys filter each minute. It is calculated from creatinine, age and sex.",
+      "high": "A higher eGFR generally means the kidneys are filtering well.",
+      "low": "An eGFR below 60 for three months or more may point to chronic kidney disease. A single low result is often re-checked.",
+      "brain": "Long-term kidney disease is linked with blood vessel changes that can also affect the brain, so protecting kidney function supports brain health.",
+      "actions": [
+        "Keep blood pressure and blood sugar under control.",
+        "Limit salt and highly processed foods."
+      ],
+      "questions": [
+        "Is this a one-off result or a trend?",
+        "Do I need a urine test for protein as well?"
+      ]
+    },
+    "ms": {
+      "about": "eGFR menganggarkan berapa banyak darah yang ditapis oleh buah pinggang setiap minit. Ia dikira daripada kreatinin, umur dan jantina.",
+      "high": "eGFR yang lebih tinggi secara amnya bermakna buah pinggang menapis dengan baik.",
+      "low": "eGFR di bawah 60 selama tiga bulan atau lebih mungkin menunjukkan penyakit buah pinggang kronik. Satu keputusan rendah sering diperiksa semula.",
+      "brain": "Penyakit buah pinggang jangka panjang dikaitkan dengan perubahan saluran darah yang juga boleh menjejaskan otak, jadi melindungi fungsi buah pinggang menyokong kesihatan otak.",
+      "actions": [
+        "Kawal tekanan darah dan gula darah.",
+        "Hadkan garam dan makanan yang banyak diproses."
+      ],
+      "questions": [
+        "Adakah ini keputusan sekali sahaja atau satu trend?",
+        "Perlukah saya ujian air kencing untuk protein juga?"
+      ]
+    },
+    "ur": {
+      "about": "eGFR اندازہ لگاتا ہے کہ آپ کے گردے ہر منٹ کتنا خون صاف کرتے ہیں۔ یہ کریٹینن، عمر اور جنس سے حساب کیا جاتا ہے۔",
+      "high": "زیادہ eGFR کا عام طور پر مطلب ہے کہ گردے اچھی طرح صفائی کر رہے ہیں۔",
+      "low": "تین مہینے یا اس سے زیادہ تک 60 سے کم eGFR گردوں کی دائمی بیماری کی طرف اشارہ کر سکتا ہے۔ ایک کم نتیجہ اکثر دوبارہ چیک کیا جاتا ہے۔",
+      "brain": "گردوں کی طویل بیماری خون کی نالیوں میں ایسی تبدیلیوں سے جڑی ہے جو دماغ پر بھی اثر ڈال سکتی ہیں، اس لیے گردوں کی حفاظت دماغی صحت کے لیے بھی مفید ہے۔",
+      "actions": [
+        "بلڈ پریشر اور شوگر کو قابو میں رکھیں۔",
+        "نمک اور زیادہ پراسیس شدہ غذائیں کم کریں۔"
+      ],
+      "questions": [
+        "کیا یہ ایک بار کا نتیجہ ہے یا ایک رجحان؟",
+        "کیا مجھے پروٹین کے لیے پیشاب کا ٹیسٹ بھی کروانا چاہیے؟"
+      ]
+    }
+  }
+}

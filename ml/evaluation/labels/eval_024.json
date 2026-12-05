@@ -1,0 +1,90 @@
+{
+  "file": "eval_024.pdf",
+  "collected_on": "2026-01-15",
+  "values": [
+    {
+      "analyte_key": "alt",
+      "value": 11.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 4.8,
+      "unit": "mmol/L",
+      "range": "3.9 - 5.5"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 4.99,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 1.66,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    },
+    {
+      "analyte_key": "hemoglobin",
+      "value": 18.5,
+      "unit": "g/dL",
+      "range": "12.0 - 15.5"
+    },
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 566.0,
+      "unit": "pg/mL",
+      "range": "200 - 900"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 171.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 81.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 22.9,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 2.0,
+      "unit": "mmol/L",
+      "range": "< 5.2"
+    },
+    {
+      "analyte_key": "sodium",
+      "value": 171.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 3.8,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 1.03,
+      "unit": "mg/dL",
+      "range": "0.60 - 1.10"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 74.0,
+      "unit": "ng/mL",
+      "range": "30 - 100"
+    }
+  ]
+}

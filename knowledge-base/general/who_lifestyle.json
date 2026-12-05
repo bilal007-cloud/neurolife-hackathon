@@ -1,0 +1,26 @@
+{
+  "id": "who_lifestyle",
+  "title": "Lifestyle steps for brain health",
+  "kind": "general",
+  "sources": [
+    {
+      "name": "WHO Guidelines: Risk reduction of cognitive decline and dementia (2019)",
+      "url": "https://www.who.int/publications/i/item/9789241550543"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "body": "The World Health Organization recommends physical activity, stopping tobacco use, a healthy balanced diet, reducing harmful alcohol use, and managing weight, blood pressure, cholesterol and diabetes to lower the risk of cognitive decline. Staying socially and mentally active is also encouraged as part of a healthy lifestyle."
+    },
+    "ms": {
+      "body": "Pertubuhan Kesihatan Sedunia mengesyorkan aktiviti fizikal, berhenti merokok, diet seimbang yang sihat, mengurangkan alkohol, serta mengawal berat badan, tekanan darah, kolesterol dan diabetes untuk menurunkan risiko penurunan kognitif. Kekal aktif dari segi sosial dan mental juga digalakkan."
+    },
+    "ur": {
+      "body": "عالمی ادارۂ صحت ذہنی کمزوری کا خطرہ کم کرنے کے لیے جسمانی سرگرمی، تمباکو چھوڑنے، متوازن صحت مند غذا، الکحل کم کرنے، اور وزن، بلڈ پریشر، کولیسٹرول اور ذیابیطس کو قابو میں رکھنے کی سفارش کرتا ہے۔ سماجی اور ذہنی طور پر متحرک رہنے کی بھی حوصلہ افزائی کی جاتی ہے۔"
+    }
+  }
+}

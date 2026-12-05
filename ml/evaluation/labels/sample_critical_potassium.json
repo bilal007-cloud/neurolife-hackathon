@@ -1,0 +1,42 @@
+{
+  "file": "sample_critical_potassium.pdf",
+  "collected_on": "2026-10-02",
+  "values": [
+    {
+      "analyte_key": "potassium",
+      "value": 6.9,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "sodium",
+      "value": 133.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 1.9,
+      "unit": "mg/dL",
+      "range": "0.60 - 1.10"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 34.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 98.0,
+      "unit": "mg/dL",
+      "range": "70 - 99"
+    },
+    {
+      "analyte_key": "hemoglobin",
+      "value": 10.9,
+      "unit": "g/dL",
+      "range": "12.0 - 15.5"
+    }
+  ]
+}

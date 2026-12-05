@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "NeuroLife",
+    "slug": "neurolife",
+    "version": "0.9.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "neurolife",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "icon": "./assets/images/icon.png",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.neurolife.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "NeuroLife uses the camera to photograph your lab report.",
+        "NSPhotoLibraryUsageDescription": "NeuroLife reads a photo of your lab report that you choose."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3B2BC4",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.neurolife.app"
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro",
+      "name": "NeuroLife",
+      "shortName": "NeuroLife",
+      "themeColor": "#3B2BC4",
+      "backgroundColor": "#F3F5FB",
+      "description": "Understand your medical report in 60 seconds, in your language.",
+      "lang": "en"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#3B2BC4",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 120
+        }
+      ],
+      "expo-sharing",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "NeuroLife uses the camera to photograph your lab report.",
+          "photosPermission": "NeuroLife reads a photo of your lab report that you choose."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "description": "Understand your medical report in 60 seconds, in your language."
+  }
+}

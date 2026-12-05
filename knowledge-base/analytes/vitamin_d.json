@@ -1,0 +1,59 @@
+{
+  "id": "vitamin_d",
+  "title": "Vitamin D (25-hydroxy)",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Vitamin D Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "This test measures the main form of vitamin D in your blood. Vitamin D helps keep bones and muscles strong.",
+      "high": "Very high vitamin D is uncommon and usually comes from taking too many supplements.",
+      "low": "Low vitamin D is common, especially with little time in the sun or darker skin. It can weaken bones and muscles. Labs and guidelines use different cut-offs for 'low'.",
+      "brain": "Studies have linked low vitamin D with poorer brain health, but it is not yet clear whether supplements improve memory. Treat it mainly for bone and general health.",
+      "actions": [
+        "Spend a short time outdoors in daylight most days, while protecting your skin.",
+        "Ask your doctor whether a supplement and what dose is right for you."
+      ],
+      "questions": [
+        "Is my level low enough to need a supplement?",
+        "When should I re-test my vitamin D?"
+      ]
+    },
+    "ms": {
+      "about": "Ujian ini mengukur bentuk utama vitamin D dalam darah anda. Vitamin D membantu memastikan tulang dan otot kuat.",
+      "high": "Vitamin D yang sangat tinggi jarang berlaku dan biasanya disebabkan oleh pengambilan suplemen yang berlebihan.",
+      "low": "Vitamin D yang rendah adalah biasa, terutamanya jika kurang terdedah kepada matahari atau berkulit gelap. Ia boleh melemahkan tulang dan otot. Makmal dan garis panduan menggunakan had 'rendah' yang berbeza.",
+      "brain": "Kajian telah mengaitkan vitamin D yang rendah dengan kesihatan otak yang lebih lemah, tetapi belum jelas sama ada suplemen meningkatkan ingatan. Rawatlah terutamanya untuk kesihatan tulang dan umum.",
+      "actions": [
+        "Luangkan sedikit masa di luar pada waktu siang kebanyakan hari, sambil melindungi kulit.",
+        "Tanya doktor sama ada suplemen dan dos yang sesuai untuk anda."
+      ],
+      "questions": [
+        "Adakah tahap saya cukup rendah untuk memerlukan suplemen?",
+        "Bilakah saya perlu menguji semula vitamin D?"
+      ]
+    },
+    "ur": {
+      "about": "یہ ٹیسٹ خون میں وٹامن D کی بنیادی شکل ناپتا ہے۔ وٹامن D ہڈیوں اور پٹھوں کو مضبوط رکھنے میں مدد کرتا ہے۔",
+      "high": "بہت زیادہ وٹامن D کم ہوتا ہے اور عام طور پر زیادہ سپلیمنٹ لینے سے ہوتا ہے۔",
+      "low": "کم وٹامن D عام ہے، خاص طور پر دھوپ میں کم وقت گزارنے یا گہری رنگت والی جلد میں۔ یہ ہڈیوں اور پٹھوں کو کمزور کر سکتا ہے۔ لیبز اور گائیڈلائنز 'کم' کی مختلف حدیں استعمال کرتی ہیں۔",
+      "brain": "تحقیق نے کم وٹامن D کو کمزور دماغی صحت سے جوڑا ہے، لیکن ابھی واضح نہیں کہ سپلیمنٹ یادداشت بہتر کرتے ہیں یا نہیں۔ اس کا علاج بنیادی طور پر ہڈیوں اور عمومی صحت کے لیے کریں۔",
+      "actions": [
+        "زیادہ تر دنوں میں جلد کی حفاظت کرتے ہوئے تھوڑا وقت دن کی روشنی میں باہر گزاریں۔",
+        "ڈاکٹر سے پوچھیں کہ کیا سپلیمنٹ چاہیے اور کتنی مقدار مناسب ہے۔"
+      ],
+      "questions": [
+        "کیا میری سطح اتنی کم ہے کہ سپلیمنٹ کی ضرورت ہو؟",
+        "مجھے وٹامن D کا دوبارہ ٹیسٹ کب کروانا چاہیے؟"
+      ]
+    }
+  }
+}

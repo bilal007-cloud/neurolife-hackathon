@@ -1,0 +1,63 @@
+{
+  "id": "hba1c",
+  "title": "HbA1c (average blood sugar)",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Hemoglobin A1C (HbA1c) Test",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+    },
+    {
+      "name": "Lancet Commission on dementia prevention, intervention and care (2024)",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01296-0/fulltext"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "HbA1c shows your average blood sugar over the past two to three months.",
+      "high": "A higher HbA1c means blood sugar has been running high. Around 5.7% to 6.4% is often called prediabetes, and 6.5% or above may point to diabetes, which a doctor confirms.",
+      "low": "A low HbA1c is uncommon and is usually not a concern on its own.",
+      "brain": "Diabetes is one of the modifiable risk factors for dementia named by the Lancet Commission. Keeping blood sugar in a healthy range supports brain and blood vessel health.",
+      "actions": [
+        "Walk briskly for 30 minutes on most days.",
+        "Cut down on sugary drinks and refined carbohydrates such as white rice and white bread."
+      ],
+      "questions": [
+        "Is my HbA1c in the prediabetes or diabetes range?",
+        "How often should I repeat this test?"
+      ]
+    },
+    "ms": {
+      "about": "HbA1c menunjukkan purata gula dalam darah anda sepanjang dua hingga tiga bulan lepas.",
+      "high": "HbA1c yang lebih tinggi bermakna gula dalam darah telah tinggi. Kira-kira 5.7% hingga 6.4% sering dipanggil pradiabetes, dan 6.5% atau lebih mungkin menunjukkan diabetes, yang disahkan oleh doktor.",
+      "low": "HbA1c yang rendah jarang berlaku dan biasanya tidak membimbangkan dengan sendirinya.",
+      "brain": "Diabetes ialah salah satu faktor risiko demensia yang boleh diubah menurut Suruhanjaya Lancet. Mengekalkan gula darah pada tahap sihat menyokong kesihatan otak dan saluran darah.",
+      "actions": [
+        "Berjalan pantas selama 30 minit pada kebanyakan hari.",
+        "Kurangkan minuman bergula dan karbohidrat ditapis seperti nasi putih dan roti putih."
+      ],
+      "questions": [
+        "Adakah HbA1c saya dalam julat pradiabetes atau diabetes?",
+        "Berapa kerap saya perlu mengulangi ujian ini?"
+      ]
+    },
+    "ur": {
+      "about": "HbA1c پچھلے دو سے تین مہینوں میں آپ کے خون میں شوگر کی اوسط سطح بتاتا ہے۔",
+      "high": "زیادہ HbA1c کا مطلب ہے کہ خون میں شوگر زیادہ رہی ہے۔ تقریباً 5.7% سے 6.4% کو اکثر پری ذیابیطس کہا جاتا ہے، اور 6.5% یا اس سے زیادہ ذیابیطس کی طرف اشارہ کر سکتا ہے، جس کی تصدیق ڈاکٹر کرتا ہے۔",
+      "low": "کم HbA1c بہت کم ہوتا ہے اور عام طور پر اکیلے پریشانی کی بات نہیں۔",
+      "brain": "لینسٹ کمیشن کے مطابق ذیابیطس ڈیمنشیا کے ان خطرات میں سے ہے جنہیں بدلا جا سکتا ہے۔ شوگر کو صحت مند حد میں رکھنا دماغ اور خون کی نالیوں کی صحت کے لیے مفید ہے۔",
+      "actions": [
+        "زیادہ تر دنوں میں 30 منٹ تیز چہل قدمی کریں۔",
+        "میٹھے مشروبات اور سفید چاول اور سفید روٹی جیسی ریفائنڈ غذائیں کم کریں۔"
+      ],
+      "questions": [
+        "کیا میرا HbA1c پری ذیابیطس یا ذیابیطس کی حد میں ہے؟",
+        "مجھے یہ ٹیسٹ کتنی بار دہرانا چاہیے؟"
+      ]
+    }
+  }
+}

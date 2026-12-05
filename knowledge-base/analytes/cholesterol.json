@@ -1,0 +1,59 @@
+{
+  "id": "cholesterol",
+  "title": "Total cholesterol",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Cholesterol Levels",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Total cholesterol is the overall amount of cholesterol in your blood, including LDL and HDL.",
+      "high": "High total cholesterol can build up in artery walls over time. Your doctor looks at it together with LDL, HDL and your other risk factors.",
+      "low": "Low total cholesterol is usually not a concern, but very low levels are sometimes checked for other causes.",
+      "brain": "Healthy blood vessels deliver oxygen to the brain. Managing cholesterol is part of looking after heart and brain health together.",
+      "actions": [
+        "Choose unsaturated fats such as olive oil, nuts and fish instead of fried foods and fatty meat.",
+        "Add fibre from oats, beans, lentils, fruit and vegetables."
+      ],
+      "questions": [
+        "What is my overall heart risk when you combine these numbers?",
+        "Do I need a repeat lipid test, and should I fast for it?"
+      ]
+    },
+    "ms": {
+      "about": "Jumlah kolesterol ialah keseluruhan kolesterol dalam darah anda, termasuk LDL dan HDL.",
+      "high": "Kolesterol yang tinggi boleh terkumpul pada dinding arteri dari masa ke masa. Doktor akan menilainya bersama LDL, HDL dan faktor risiko lain.",
+      "low": "Jumlah kolesterol yang rendah biasanya tidak membimbangkan, tetapi tahap yang sangat rendah kadangkala diperiksa untuk punca lain.",
+      "brain": "Saluran darah yang sihat membawa oksigen ke otak. Mengawal kolesterol ialah sebahagian daripada menjaga kesihatan jantung dan otak bersama-sama.",
+      "actions": [
+        "Pilih lemak tak tepu seperti minyak zaitun, kacang dan ikan berbanding makanan bergoreng dan daging berlemak.",
+        "Tambah serat daripada oat, kekacang, lentil, buah-buahan dan sayur-sayuran."
+      ],
+      "questions": [
+        "Apakah risiko jantung saya secara keseluruhan jika semua nombor ini digabungkan?",
+        "Perlukah saya ulang ujian lipid, dan perlukah saya berpuasa?"
+      ]
+    },
+    "ur": {
+      "about": "کل کولیسٹرول آپ کے خون میں موجود تمام کولیسٹرول ہے، جس میں LDL اور HDL شامل ہیں۔",
+      "high": "زیادہ کولیسٹرول وقت کے ساتھ شریانوں کی دیواروں میں جمع ہو سکتا ہے۔ ڈاکٹر اسے LDL، HDL اور دوسرے خطرات کے ساتھ ملا کر دیکھتا ہے۔",
+      "low": "کم کولیسٹرول عام طور پر پریشانی کی بات نہیں، لیکن بہت کم سطح کی کبھی کبھار دوسری وجوہات کے لیے جانچ کی جاتی ہے۔",
+      "brain": "صحت مند خون کی نالیاں دماغ تک آکسیجن پہنچاتی ہیں۔ کولیسٹرول کو قابو میں رکھنا دل اور دماغ دونوں کی صحت کا حصہ ہے۔",
+      "actions": [
+        "تلی ہوئی چیزوں اور چربی والے گوشت کی جگہ زیتون کا تیل، میوے اور مچھلی جیسی صحت مند چکنائی لیں۔",
+        "جئی، دالوں، پھلوں اور سبزیوں سے فائبر بڑھائیں۔"
+      ],
+      "questions": [
+        "ان سب نمبروں کو ملا کر میرے دل کا مجموعی خطرہ کیا ہے؟",
+        "کیا مجھے لپڈ ٹیسٹ دوبارہ کروانا چاہیے، اور کیا خالی پیٹ ہونا ضروری ہے؟"
+      ]
+    }
+  }
+}

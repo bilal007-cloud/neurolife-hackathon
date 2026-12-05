@@ -1,0 +1,63 @@
+{
+  "id": "glucose",
+  "title": "Fasting blood glucose",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Blood Glucose Test",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    },
+    {
+      "name": "Lancet Commission on dementia prevention, intervention and care (2024)",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01296-0/fulltext"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Fasting glucose measures the sugar in your blood after not eating for at least eight hours.",
+      "high": "A high fasting glucose can be a sign of prediabetes or diabetes. Stress, illness and some medicines can also raise it, so doctors often repeat the test.",
+      "low": "Low blood sugar can cause shakiness, sweating and confusion. Very low levels need prompt treatment.",
+      "brain": "Steady blood sugar matters for the brain, which uses glucose as its main fuel. Long-term high blood sugar is linked to higher dementia risk.",
+      "actions": [
+        "Eat regular meals with vegetables, protein and whole grains.",
+        "Stay active after meals, even a 10-minute walk helps."
+      ],
+      "questions": [
+        "Should I have an HbA1c test to confirm this result?",
+        "Could any of my medicines affect my blood sugar?"
+      ]
+    },
+    "ms": {
+      "about": "Glukosa puasa mengukur gula dalam darah selepas tidak makan sekurang-kurangnya lapan jam.",
+      "high": "Glukosa puasa yang tinggi boleh menjadi tanda pradiabetes atau diabetes. Tekanan, penyakit dan sesetengah ubat juga boleh meningkatkannya, jadi doktor sering mengulangi ujian ini.",
+      "low": "Gula darah rendah boleh menyebabkan menggigil, berpeluh dan keliru. Tahap yang sangat rendah memerlukan rawatan segera.",
+      "brain": "Gula darah yang stabil penting untuk otak, yang menggunakan glukosa sebagai bahan api utama. Gula darah tinggi jangka panjang dikaitkan dengan risiko demensia yang lebih tinggi.",
+      "actions": [
+        "Makan secara teratur dengan sayur-sayuran, protein dan bijirin penuh.",
+        "Kekal aktif selepas makan, berjalan 10 minit pun membantu."
+      ],
+      "questions": [
+        "Perlukah saya buat ujian HbA1c untuk mengesahkan keputusan ini?",
+        "Adakah ubat saya boleh menjejaskan gula darah?"
+      ]
+    },
+    "ur": {
+      "about": "فاسٹنگ گلوکوز کم از کم آٹھ گھنٹے کچھ نہ کھانے کے بعد خون میں شوگر ناپتا ہے۔",
+      "high": "زیادہ فاسٹنگ گلوکوز پری ذیابیطس یا ذیابیطس کی علامت ہو سکتا ہے۔ ذہنی دباؤ، بیماری اور کچھ دوائیں بھی اسے بڑھا سکتی ہیں، اس لیے ڈاکٹر اکثر ٹیسٹ دہراتے ہیں۔",
+      "low": "کم شوگر سے کپکپی، پسینہ اور الجھن ہو سکتی ہے۔ بہت کم سطح کا فوری علاج ضروری ہے۔",
+      "brain": "دماغ گلوکوز کو اپنے بنیادی ایندھن کے طور پر استعمال کرتا ہے، اس لیے متوازن شوگر اہم ہے۔ لمبے عرصے تک زیادہ شوگر ڈیمنشیا کے زیادہ خطرے سے جڑی ہے۔",
+      "actions": [
+        "سبزیوں، پروٹین اور ثابت اناج کے ساتھ باقاعدہ کھانا کھائیں۔",
+        "کھانے کے بعد متحرک رہیں، 10 منٹ کی واک بھی مدد کرتی ہے۔"
+      ],
+      "questions": [
+        "کیا اس نتیجے کی تصدیق کے لیے مجھے HbA1c ٹیسٹ کروانا چاہیے؟",
+        "کیا میری کوئی دوا شوگر پر اثر ڈال سکتی ہے؟"
+      ]
+    }
+  }
+}

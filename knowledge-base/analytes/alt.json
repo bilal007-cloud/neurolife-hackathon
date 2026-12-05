@@ -1,0 +1,63 @@
+{
+  "id": "alt",
+  "title": "ALT (liver enzyme)",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: ALT Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/alt-blood-test/"
+    },
+    {
+      "name": "Lancet Commission on dementia prevention, intervention and care (2024)",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01296-0/fulltext"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "ALT is an enzyme found mostly in the liver. When liver cells are irritated or damaged, ALT can leak into the blood.",
+      "high": "A raised ALT can be caused by fatty liver, alcohol, some medicines and supplements, or infections such as hepatitis. Mild rises are common and often re-checked.",
+      "low": "A low ALT is usually not a concern.",
+      "brain": "Heavy alcohol use is one of the modifiable dementia risk factors named by the Lancet Commission, and it can also raise liver enzymes.",
+      "actions": [
+        "Limit alcohol, or avoid it while your liver results are being looked into.",
+        "Keep a list of all medicines, herbal remedies and supplements to show your doctor."
+      ],
+      "questions": [
+        "What might be causing my raised ALT?",
+        "Do I need a liver ultrasound or more blood tests?"
+      ]
+    },
+    "ms": {
+      "about": "ALT ialah enzim yang kebanyakannya terdapat dalam hati. Apabila sel hati terganggu atau rosak, ALT boleh bocor ke dalam darah.",
+      "high": "ALT yang meningkat boleh disebabkan oleh hati berlemak, alkohol, sesetengah ubat dan suplemen, atau jangkitan seperti hepatitis. Peningkatan sedikit adalah biasa dan sering diperiksa semula.",
+      "low": "ALT yang rendah biasanya tidak membimbangkan.",
+      "brain": "Pengambilan alkohol yang banyak ialah salah satu faktor risiko demensia yang boleh diubah menurut Suruhanjaya Lancet, dan ia juga boleh meningkatkan enzim hati.",
+      "actions": [
+        "Hadkan alkohol, atau elakkan semasa keputusan hati anda sedang disiasat.",
+        "Simpan senarai semua ubat, ubat herba dan suplemen untuk ditunjukkan kepada doktor."
+      ],
+      "questions": [
+        "Apakah yang mungkin menyebabkan ALT saya meningkat?",
+        "Perlukah saya ultrabunyi hati atau ujian darah lain?"
+      ]
+    },
+    "ur": {
+      "about": "ALT ایک انزائم ہے جو زیادہ تر جگر میں پایا جاتا ہے۔ جب جگر کے خلیوں کو تکلیف یا نقصان ہو تو ALT خون میں آ سکتا ہے۔",
+      "high": "بڑھا ہوا ALT فیٹی لیور، الکحل، کچھ دواؤں اور سپلیمنٹس یا ہیپاٹائٹس جیسے انفیکشن کی وجہ سے ہو سکتا ہے۔ ہلکا اضافہ عام ہے اور اکثر دوبارہ چیک کیا جاتا ہے۔",
+      "low": "کم ALT عام طور پر پریشانی کی بات نہیں۔",
+      "brain": "لینسٹ کمیشن کے مطابق زیادہ الکحل ڈیمنشیا کے قابلِ تبدیل خطرات میں سے ہے، اور یہ جگر کے انزائمز بھی بڑھا سکتی ہے۔",
+      "actions": [
+        "الکحل کم کریں، یا جگر کے نتائج کی جانچ کے دوران اس سے پرہیز کریں۔",
+        "تمام دواؤں، جڑی بوٹیوں اور سپلیمنٹس کی فہرست ڈاکٹر کو دکھانے کے لیے رکھیں۔"
+      ],
+      "questions": [
+        "میرے بڑھے ہوئے ALT کی ممکنہ وجہ کیا ہے؟",
+        "کیا مجھے جگر کا الٹراساؤنڈ یا مزید خون کے ٹیسٹ چاہییں؟"
+      ]
+    }
+  }
+}

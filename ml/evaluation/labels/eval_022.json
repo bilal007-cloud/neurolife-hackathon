@@ -1,0 +1,84 @@
+{
+  "file": "eval_022.pdf",
+  "collected_on": "2025-04-15",
+  "values": [
+    {
+      "analyte_key": "vitamin_d",
+      "value": 109.8,
+      "unit": "nmol/L",
+      "range": "74.9 - 249.6"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 2.29,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 18.9,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "potassium",
+      "value": 2.8,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 2.7,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 76.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 89.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 86.0,
+      "unit": "umol/L",
+      "range": "53 - 97"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 6.3,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 945.0,
+      "unit": "pg/mL",
+      "range": "200 - 900"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 1.5,
+      "unit": "mmol/L",
+      "range": "> 1.0"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 2.39,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "hemoglobin",
+      "value": 8.5,
+      "unit": "g/dL",
+      "range": "12.0 - 15.5"
+    }
+  ]
+}

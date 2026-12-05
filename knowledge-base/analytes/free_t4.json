@@ -1,0 +1,59 @@
+{
+  "id": "free_t4",
+  "title": "Free T4 (thyroxine)",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Thyroxine (T4) Test",
+      "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Free T4 is the active thyroid hormone circulating in your blood. It is usually read together with TSH.",
+      "high": "A high free T4 can point to an overactive thyroid.",
+      "low": "A low free T4 can point to an underactive thyroid, especially when TSH is high.",
+      "brain": "Thyroid hormones affect energy, mood and thinking speed. Correcting thyroid problems can improve these symptoms.",
+      "actions": [
+        "Bring a list of all medicines and supplements, as some, such as biotin, can affect thyroid tests.",
+        "Follow up abnormal thyroid results with your doctor."
+      ],
+      "questions": [
+        "What do my TSH and free T4 mean together?",
+        "Is any treatment needed?"
+      ]
+    },
+    "ms": {
+      "about": "T4 bebas ialah hormon tiroid aktif yang beredar dalam darah. Ia biasanya dibaca bersama TSH.",
+      "high": "T4 bebas yang tinggi boleh menunjukkan tiroid terlalu aktif.",
+      "low": "T4 bebas yang rendah boleh menunjukkan tiroid kurang aktif, terutamanya apabila TSH tinggi.",
+      "brain": "Hormon tiroid mempengaruhi tenaga, mood dan kelajuan berfikir. Membetulkan masalah tiroid boleh memperbaiki simptom ini.",
+      "actions": [
+        "Bawa senarai semua ubat dan suplemen, kerana sesetengahnya seperti biotin boleh menjejaskan ujian tiroid.",
+        "Rujuk keputusan tiroid yang tidak normal kepada doktor."
+      ],
+      "questions": [
+        "Apakah maksud TSH dan T4 bebas saya apabila dilihat bersama?",
+        "Adakah rawatan diperlukan?"
+      ]
+    },
+    "ur": {
+      "about": "فری T4 خون میں گردش کرنے والا فعال تھائرائیڈ ہارمون ہے۔ اسے عام طور پر TSH کے ساتھ پڑھا جاتا ہے۔",
+      "high": "زیادہ فری T4 زیادہ فعال تھائرائیڈ کی طرف اشارہ کر سکتا ہے۔",
+      "low": "کم فری T4 کم فعال تھائرائیڈ کی طرف اشارہ کر سکتا ہے، خاص طور پر جب TSH زیادہ ہو۔",
+      "brain": "تھائرائیڈ ہارمون توانائی، موڈ اور سوچنے کی رفتار پر اثر ڈالتے ہیں۔ تھائرائیڈ کے مسائل درست کرنے سے یہ علامات بہتر ہو سکتی ہیں۔",
+      "actions": [
+        "تمام دواؤں اور سپلیمنٹس کی فہرست ساتھ لائیں، کیونکہ بایوٹن جیسی کچھ چیزیں تھائرائیڈ ٹیسٹ پر اثر ڈال سکتی ہیں۔",
+        "غیر معمولی تھائرائیڈ نتائج پر ڈاکٹر سے رجوع کریں۔"
+      ],
+      "questions": [
+        "میرے TSH اور فری T4 کا ایک ساتھ کیا مطلب ہے؟",
+        "کیا کسی علاج کی ضرورت ہے؟"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# Render blueprint: one web service runs the API and the web app.
+# render.com → New → Blueprint → pick this repository.
+#
+# Hackathon setup: the free plan. It has no disk, so demo data resets when the service restarts
+# (fine: "Explore the 3D Brain Map" seeds fresh demo data each time), and it sleeps after
+# 15 minutes without visits (the first visit then takes about a minute to wake it up).
+# For a service that never sleeps, change plan to "starter" (paid) and add back the disk:
+#   disk: { name: neurolife-data, mountPath: /data, sizeGB: 1 }
+services:
+  - type: web
+    name: neurolife
+    runtime: docker
+    dockerfilePath: services/api/Dockerfile
+    dockerContext: .
+    region: singapore
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS
+        value: "*"

@@ -1,0 +1,48 @@
+{
+  "file": "eval_029.pdf",
+  "collected_on": "2025-05-24",
+  "values": [
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 254.0,
+      "unit": "pg/mL",
+      "range": "200 - 900"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 4.7,
+      "unit": "mmol/L",
+      "range": "3.9 - 5.5"
+    },
+    {
+      "analyte_key": "potassium",
+      "value": 5.0,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 242.1,
+      "unit": "nmol/L",
+      "range": "74.9 - 249.6"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 4.5,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "sodium",
+      "value": 112.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 5.3,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    }
+  ]
+}

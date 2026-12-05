@@ -1,0 +1,96 @@
+{
+  "file": "aishah_2026-04.pdf",
+  "collected_on": "2026-04-08",
+  "values": [
+    {
+      "analyte_key": "hba1c",
+      "value": 6.2,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 6.2,
+      "unit": "mmol/L",
+      "range": "3.9 - 5.5"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 5.7,
+      "unit": "mmol/L",
+      "range": "< 5.2"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 3.6,
+      "unit": "mmol/L",
+      "range": "< 2.6"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 1.2,
+      "unit": "mmol/L",
+      "range": "> 1.0"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 2.0,
+      "unit": "mmol/L",
+      "range": "< 1.7"
+    },
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 157.9,
+      "unit": "pmol/L",
+      "range": "147.6 - 664.2"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 24.0,
+      "unit": "ng/mL",
+      "range": "30 - 100"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 3.85,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "hemoglobin",
+      "value": 12.1,
+      "unit": "g/dL",
+      "range": "12.0 - 15.5"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 0.92,
+      "unit": "mg/dL",
+      "range": "0.60 - 1.10"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 66.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "potassium",
+      "value": 4.5,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "sodium",
+      "value": 138.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 5.8,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    }
+  ]
+}

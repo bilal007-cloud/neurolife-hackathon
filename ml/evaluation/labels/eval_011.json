@@ -1,0 +1,42 @@
+{
+  "file": "eval_011.pdf",
+  "collected_on": "2026-01-01",
+  "values": [
+    {
+      "analyte_key": "sodium",
+      "value": 114.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 26.2,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 98.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 4.5,
+      "unit": "mmol/L",
+      "range": "< 5.2"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 45.0,
+      "unit": "mg/dL",
+      "range": "> 40"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 5.0,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    }
+  ]
+}

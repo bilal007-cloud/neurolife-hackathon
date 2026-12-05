@@ -1,0 +1,66 @@
+{
+  "file": "eval_013.pdf",
+  "collected_on": "2025-03-13",
+  "values": [
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 7.5,
+      "unit": "mmol/L",
+      "range": "3.9 - 5.5"
+    },
+    {
+      "analyte_key": "alt",
+      "value": 45.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 83.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 7.0,
+      "unit": "mmol/L",
+      "range": "< 5.2"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 1.4,
+      "unit": "mmol/L",
+      "range": "> 1.0"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 11.3,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 2.8,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 90.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "potassium",
+      "value": 4.7,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 2.95,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    }
+  ]
+}

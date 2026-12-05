@@ -1,0 +1,84 @@
+{
+  "file": "eval_005.pdf",
+  "collected_on": "2025-04-27",
+  "values": [
+    {
+      "analyte_key": "alt",
+      "value": 20.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "potassium",
+      "value": 6.9,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "sodium",
+      "value": 134.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 2.2,
+      "unit": "mmol/L",
+      "range": "> 1.0"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 131.0,
+      "unit": "mg/dL",
+      "range": "70 - 99"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 226.0,
+      "unit": "mg/dL",
+      "range": "< 200"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 80.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 150.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 1.9,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 24.0,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 1.0,
+      "unit": "mg/dL",
+      "range": "0.60 - 1.10"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 5.11,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 4.6,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    }
+  ]
+}

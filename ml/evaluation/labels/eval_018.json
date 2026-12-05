@@ -1,0 +1,48 @@
+{
+  "file": "eval_018.pdf",
+  "collected_on": "2026-07-17",
+  "values": [
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 425.8,
+      "unit": "pmol/L",
+      "range": "147.6 - 664.2"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 7.2,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 0.69,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 106.0,
+      "unit": "mg/dL",
+      "range": "> 40"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 169.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 7.0,
+      "unit": "mmol/L",
+      "range": "3.9 - 5.5"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 3.0,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    }
+  ]
+}

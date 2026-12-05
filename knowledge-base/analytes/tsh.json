@@ -1,0 +1,59 @@
+{
+  "id": "tsh",
+  "title": "TSH (thyroid stimulating hormone)",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: TSH (Thyroid-stimulating hormone) Test",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "TSH is a hormone from the pituitary gland that tells your thyroid how much thyroid hormone to make.",
+      "high": "A high TSH often means the thyroid is underactive (hypothyroidism). This can cause tiredness, weight gain, feeling cold and slowed thinking.",
+      "low": "A low TSH can mean the thyroid is overactive (hyperthyroidism), which can cause a fast heartbeat, weight loss, anxiety and poor sleep.",
+      "brain": "An underactive thyroid is a treatable cause of slowed thinking and memory complaints, so doctors often check TSH when someone has these symptoms.",
+      "actions": [
+        "Note any symptoms such as tiredness, feeling cold or brain fog to discuss with your doctor.",
+        "Do not start or stop thyroid medicine without medical advice."
+      ],
+      "questions": [
+        "Do I need a free T4 test to understand this result?",
+        "Could my thyroid explain my energy or concentration?"
+      ]
+    },
+    "ms": {
+      "about": "TSH ialah hormon daripada kelenjar pituitari yang memberitahu tiroid berapa banyak hormon tiroid perlu dihasilkan.",
+      "high": "TSH yang tinggi sering bermakna tiroid kurang aktif (hipotiroidisme). Ini boleh menyebabkan keletihan, berat badan bertambah, rasa sejuk dan pemikiran perlahan.",
+      "low": "TSH yang rendah boleh bermakna tiroid terlalu aktif (hipertiroidisme), yang boleh menyebabkan degupan jantung laju, berat badan turun, kebimbangan dan tidur tidak lena.",
+      "brain": "Tiroid yang kurang aktif ialah punca pemikiran perlahan dan masalah ingatan yang boleh dirawat, jadi doktor sering memeriksa TSH apabila seseorang mengalami simptom ini.",
+      "actions": [
+        "Catat simptom seperti keletihan, rasa sejuk atau kabut otak untuk dibincangkan dengan doktor.",
+        "Jangan mula atau berhenti ubat tiroid tanpa nasihat perubatan."
+      ],
+      "questions": [
+        "Perlukah saya ujian T4 bebas untuk memahami keputusan ini?",
+        "Bolehkah tiroid saya menjelaskan tenaga atau tumpuan saya?"
+      ]
+    },
+    "ur": {
+      "about": "TSH پٹیوٹری غدود کا ایک ہارمون ہے جو تھائرائیڈ کو بتاتا ہے کہ کتنا تھائرائیڈ ہارمون بنانا ہے۔",
+      "high": "زیادہ TSH کا اکثر مطلب ہے کہ تھائرائیڈ کم کام کر رہا ہے (ہائپوتھائرائیڈزم)۔ اس سے تھکاوٹ، وزن بڑھنا، سردی لگنا اور سوچ کا سست ہونا ہو سکتا ہے۔",
+      "low": "کم TSH کا مطلب ہو سکتا ہے کہ تھائرائیڈ زیادہ کام کر رہا ہے (ہائپرتھائرائیڈزم)، جس سے دل کی تیز دھڑکن، وزن کم ہونا، گھبراہٹ اور کم نیند ہو سکتی ہے۔",
+      "brain": "کم فعال تھائرائیڈ سوچ کی سستی اور یادداشت کی شکایات کی قابلِ علاج وجہ ہے، اس لیے ان علامات میں ڈاکٹر اکثر TSH چیک کرتے ہیں۔",
+      "actions": [
+        "تھکاوٹ، سردی لگنا یا ذہنی دھند جیسی علامات نوٹ کریں تاکہ ڈاکٹر سے بات کر سکیں۔",
+        "طبی مشورے کے بغیر تھائرائیڈ کی دوا شروع یا بند نہ کریں۔"
+      ],
+      "questions": [
+        "کیا اس نتیجے کو سمجھنے کے لیے مجھے فری T4 ٹیسٹ کی ضرورت ہے؟",
+        "کیا میرا تھائرائیڈ میری توانائی یا توجہ کی کمی کی وجہ ہو سکتا ہے؟"
+      ]
+    }
+  }
+}

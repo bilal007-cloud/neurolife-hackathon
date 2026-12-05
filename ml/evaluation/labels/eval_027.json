@@ -1,0 +1,60 @@
+{
+  "file": "eval_027.pdf",
+  "collected_on": "2025-05-08",
+  "values": [
+    {
+      "analyte_key": "alt",
+      "value": 29.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 12.4,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 209.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 85.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 2.7,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 237.0,
+      "unit": "mg/dL",
+      "range": "< 200"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 83.0,
+      "unit": "mg/dL",
+      "range": "> 40"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 5.55,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 55.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    }
+  ]
+}

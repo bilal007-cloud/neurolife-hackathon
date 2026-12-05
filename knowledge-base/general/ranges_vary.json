@@ -1,0 +1,26 @@
+{
+  "id": "ranges_vary",
+  "title": "Why reference ranges differ",
+  "kind": "general",
+  "sources": [
+    {
+      "name": "MedlinePlus: Understanding Your Lab Test Results",
+      "url": "https://medlineplus.gov/lab-tests/understanding-your-lab-test-results/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "body": "A reference range is the set of values seen in most healthy people. Ranges can differ between labs, and by age and sex. A result slightly outside the range does not always mean a problem, and a result inside it does not rule one out. Your doctor reads results together with your symptoms, history and earlier tests."
+    },
+    "ms": {
+      "body": "Julat rujukan ialah nilai yang dilihat pada kebanyakan orang sihat. Julat boleh berbeza antara makmal, umur dan jantina. Keputusan yang sedikit di luar julat tidak semestinya bermakna masalah. Doktor membaca keputusan bersama simptom, sejarah dan ujian terdahulu anda."
+    },
+    "ur": {
+      "body": "ریفرنس رینج وہ قدریں ہیں جو زیادہ تر صحت مند لوگوں میں دیکھی جاتی ہیں۔ یہ حدیں لیبز، عمر اور جنس کے لحاظ سے مختلف ہو سکتی ہیں۔ حد سے تھوڑا باہر نتیجہ ہمیشہ مسئلہ نہیں ہوتا۔ ڈاکٹر نتائج کو آپ کی علامات، تاریخ اور پچھلے ٹیسٹوں کے ساتھ ملا کر پڑھتا ہے۔"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "hdl",
+  "title": "HDL cholesterol",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Cholesterol Levels",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "HDL is often called 'good' cholesterol because it helps carry extra cholesterol away from the arteries.",
+      "high": "A higher HDL is usually considered protective for the heart.",
+      "low": "A low HDL is linked to higher heart disease risk. Inactivity, smoking and excess weight can lower it.",
+      "brain": "Heart and blood vessel health is closely tied to brain health, because the brain depends on good blood flow.",
+      "actions": [
+        "Regular aerobic exercise can help raise HDL.",
+        "If you smoke, ask about support to quit."
+      ],
+      "questions": [
+        "How does my HDL affect my overall heart risk?",
+        "What kind of exercise would suit me best?"
+      ]
+    },
+    "ms": {
+      "about": "HDL sering dipanggil kolesterol 'baik' kerana ia membantu membawa kolesterol berlebihan keluar dari arteri.",
+      "high": "HDL yang lebih tinggi biasanya dianggap melindungi jantung.",
+      "low": "HDL yang rendah dikaitkan dengan risiko penyakit jantung yang lebih tinggi. Kurang aktif, merokok dan berat badan berlebihan boleh menurunkannya.",
+      "brain": "Kesihatan jantung dan saluran darah berkait rapat dengan kesihatan otak, kerana otak bergantung pada aliran darah yang baik.",
+      "actions": [
+        "Senaman aerobik yang kerap boleh membantu meningkatkan HDL.",
+        "Jika anda merokok, tanya tentang sokongan untuk berhenti."
+      ],
+      "questions": [
+        "Bagaimanakah HDL saya mempengaruhi risiko jantung keseluruhan?",
+        "Jenis senaman apakah yang paling sesuai untuk saya?"
+      ]
+    },
+    "ur": {
+      "about": "HDL کو اکثر 'اچھا' کولیسٹرول کہا جاتا ہے کیونکہ یہ اضافی کولیسٹرول کو شریانوں سے دور لے جانے میں مدد کرتا ہے۔",
+      "high": "زیادہ HDL عام طور پر دل کے لیے حفاظتی سمجھا جاتا ہے۔",
+      "low": "کم HDL دل کی بیماری کے زیادہ خطرے سے جڑا ہے۔ سستی، سگریٹ نوشی اور زیادہ وزن اسے کم کر سکتے ہیں۔",
+      "brain": "دل اور خون کی نالیوں کی صحت دماغی صحت سے گہرا تعلق رکھتی ہے، کیونکہ دماغ اچھے خون کے بہاؤ پر منحصر ہے۔",
+      "actions": [
+        "باقاعدہ ایروبک ورزش HDL بڑھانے میں مدد کر سکتی ہے۔",
+        "اگر آپ سگریٹ پیتے ہیں تو چھوڑنے کے لیے مدد کے بارے میں پوچھیں۔"
+      ],
+      "questions": [
+        "میرا HDL میرے دل کے مجموعی خطرے پر کیسے اثر ڈالتا ہے؟",
+        "میرے لیے کس قسم کی ورزش بہتر رہے گی؟"
+      ]
+    }
+  }
+}

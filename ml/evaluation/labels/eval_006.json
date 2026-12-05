@@ -1,0 +1,72 @@
+{
+  "file": "eval_006.pdf",
+  "collected_on": "2025-08-06",
+  "values": [
+    {
+      "analyte_key": "hba1c",
+      "value": 7.6,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 3.4,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 47.0,
+      "unit": "ng/mL",
+      "range": "30 - 100"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 8.0,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 1.2,
+      "unit": "mmol/L",
+      "range": "> 1.0"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 51.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    },
+    {
+      "analyte_key": "hemoglobin",
+      "value": 16.7,
+      "unit": "g/dL",
+      "range": "12.0 - 15.5"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 5.07,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 183.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "alt",
+      "value": 40.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 1.84,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    }
+  ]
+}

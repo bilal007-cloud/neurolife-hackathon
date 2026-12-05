@@ -1,0 +1,72 @@
+{
+  "file": "eval_001.pdf",
+  "collected_on": "2025-09-19",
+  "values": [
+    {
+      "analyte_key": "ldl",
+      "value": 94.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 4.1,
+      "unit": "mmol/L",
+      "range": "< 5.2"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 76.0,
+      "unit": "mg/dL",
+      "range": "70 - 99"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 4.51,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "crp",
+      "value": 5.3,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 8.4,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 1.69,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 83.0,
+      "unit": "ng/mL",
+      "range": "30 - 100"
+    },
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 826.6,
+      "unit": "pmol/L",
+      "range": "147.6 - 664.2"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 165.0,
+      "unit": "mg/dL",
+      "range": "< 150"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 65.0,
+      "unit": "umol/L",
+      "range": "53 - 97"
+    }
+  ]
+}

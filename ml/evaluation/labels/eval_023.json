@@ -1,0 +1,54 @@
+{
+  "file": "eval_023.pdf",
+  "collected_on": "2026-12-04",
+  "values": [
+    {
+      "analyte_key": "folate",
+      "value": 26.0,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "potassium",
+      "value": 2.7,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 45.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    },
+    {
+      "analyte_key": "alt",
+      "value": 49.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 1.37,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 6.4,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 1.26,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "total_cholesterol",
+      "value": 157.0,
+      "unit": "mg/dL",
+      "range": "< 200"
+    }
+  ]
+}

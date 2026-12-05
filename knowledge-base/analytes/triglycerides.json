@@ -1,0 +1,59 @@
+{
+  "id": "triglycerides",
+  "title": "Triglycerides",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Triglycerides Test",
+      "url": "https://medlineplus.gov/lab-tests/triglycerides-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Triglycerides are a type of fat in the blood that the body uses for energy.",
+      "high": "High triglycerides are linked to heart disease. Sugary foods, alcohol, excess weight and not fasting before the test can raise them.",
+      "low": "Low triglycerides are usually not a concern.",
+      "brain": "High triglycerides often come with other metabolic risks, such as high blood sugar, that also affect brain health.",
+      "actions": [
+        "Cut back on sweets, sugary drinks and alcohol.",
+        "Eat oily fish such as salmon, sardines or mackerel twice a week if you can."
+      ],
+      "questions": [
+        "Was I meant to fast before this test?",
+        "Should we check my blood sugar and liver as well?"
+      ]
+    },
+    "ms": {
+      "about": "Trigliserida ialah sejenis lemak dalam darah yang digunakan oleh badan untuk tenaga.",
+      "high": "Trigliserida yang tinggi dikaitkan dengan penyakit jantung. Makanan manis, alkohol, berat badan berlebihan dan tidak berpuasa sebelum ujian boleh meningkatkannya.",
+      "low": "Trigliserida yang rendah biasanya tidak membimbangkan.",
+      "brain": "Trigliserida yang tinggi sering datang bersama risiko metabolik lain, seperti gula darah tinggi, yang turut menjejaskan kesihatan otak.",
+      "actions": [
+        "Kurangkan gula-gula, minuman manis dan alkohol.",
+        "Makan ikan berminyak seperti salmon, sardin atau tenggiri dua kali seminggu jika boleh."
+      ],
+      "questions": [
+        "Adakah saya sepatutnya berpuasa sebelum ujian ini?",
+        "Perlukah kita periksa gula darah dan hati juga?"
+      ]
+    },
+    "ur": {
+      "about": "ٹرائی گلیسرائیڈز خون میں چکنائی کی ایک قسم ہے جسے جسم توانائی کے لیے استعمال کرتا ہے۔",
+      "high": "زیادہ ٹرائی گلیسرائیڈز دل کی بیماری سے جڑے ہیں۔ میٹھی چیزیں، الکحل، زیادہ وزن اور ٹیسٹ سے پہلے کھانا کھا لینا انہیں بڑھا سکتا ہے۔",
+      "low": "کم ٹرائی گلیسرائیڈز عام طور پر پریشانی کی بات نہیں۔",
+      "brain": "زیادہ ٹرائی گلیسرائیڈز اکثر دوسرے میٹابولک خطرات، جیسے زیادہ شوگر، کے ساتھ آتے ہیں جو دماغی صحت پر بھی اثر ڈالتے ہیں۔",
+      "actions": [
+        "مٹھائیاں، میٹھے مشروبات اور الکحل کم کریں۔",
+        "اگر ممکن ہو تو ہفتے میں دو بار سالمن یا سارڈین جیسی تیل والی مچھلی کھائیں۔"
+      ],
+      "questions": [
+        "کیا مجھے یہ ٹیسٹ خالی پیٹ کروانا تھا؟",
+        "کیا ہمیں شوگر اور جگر کی بھی جانچ کرنی چاہیے؟"
+      ]
+    }
+  }
+}

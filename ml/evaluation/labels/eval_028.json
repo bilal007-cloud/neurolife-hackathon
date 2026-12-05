@@ -1,0 +1,48 @@
+{
+  "file": "eval_028.pdf",
+  "collected_on": "2025-01-27",
+  "values": [
+    {
+      "analyte_key": "hemoglobin",
+      "value": 210.0,
+      "unit": "g/L",
+      "range": "120 - 155"
+    },
+    {
+      "analyte_key": "sodium",
+      "value": 106.0,
+      "unit": "mmol/L",
+      "range": "135 - 145"
+    },
+    {
+      "analyte_key": "triglycerides",
+      "value": 1.6,
+      "unit": "mmol/L",
+      "range": "< 1.7"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 18.2,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "tsh",
+      "value": 1.44,
+      "unit": "mIU/L",
+      "range": "0.40 - 4.00"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 59.0,
+      "unit": "mg/dL",
+      "range": "> 40"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 0.84,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "potassium",
+  "title": "Potassium",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Potassium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "Potassium is a mineral that helps your nerves, muscles and heart work properly.",
+      "high": "High potassium can affect the heart rhythm. It can be caused by kidney problems, some medicines or a sample that was damaged during the blood draw. Very high levels need urgent medical attention.",
+      "low": "Low potassium can cause weakness, cramps and an irregular heartbeat. Vomiting, diarrhoea and water pills are common causes. Very low levels need urgent care.",
+      "brain": "Electrolytes like potassium keep nerve signals working. Large imbalances can cause weakness or confusion, which improve once corrected.",
+      "actions": [
+        "Do not take potassium supplements or salt substitutes unless your doctor advises it.",
+        "Ask whether the test should be repeated to confirm the result."
+      ],
+      "questions": [
+        "Is this result reliable or should it be repeated?",
+        "Could any of my medicines be affecting my potassium?"
+      ]
+    },
+    "ms": {
+      "about": "Kalium ialah mineral yang membantu saraf, otot dan jantung berfungsi dengan betul.",
+      "high": "Kalium yang tinggi boleh menjejaskan rentak jantung. Ia boleh disebabkan oleh masalah buah pinggang, sesetengah ubat atau sampel darah yang rosak semasa diambil. Tahap yang sangat tinggi memerlukan rawatan perubatan segera.",
+      "low": "Kalium yang rendah boleh menyebabkan lemah, kekejangan dan degupan jantung tidak teratur. Muntah, cirit-birit dan ubat air ialah punca biasa. Tahap yang sangat rendah memerlukan rawatan segera.",
+      "brain": "Elektrolit seperti kalium memastikan isyarat saraf berfungsi. Ketidakseimbangan yang besar boleh menyebabkan lemah atau keliru, yang bertambah baik setelah dibetulkan.",
+      "actions": [
+        "Jangan ambil suplemen kalium atau pengganti garam melainkan dinasihatkan oleh doktor.",
+        "Tanya sama ada ujian perlu diulang untuk mengesahkan keputusan."
+      ],
+      "questions": [
+        "Adakah keputusan ini tepat atau perlu diulang?",
+        "Adakah ubat saya mungkin menjejaskan kalium saya?"
+      ]
+    },
+    "ur": {
+      "about": "پوٹاشیم ایک معدنیات ہے جو اعصاب، پٹھوں اور دل کو صحیح کام کرنے میں مدد دیتی ہے۔",
+      "high": "زیادہ پوٹاشیم دل کی دھڑکن پر اثر ڈال سکتا ہے۔ یہ گردوں کے مسائل، کچھ دواؤں یا خون نکالتے وقت خراب ہونے والے نمونے کی وجہ سے ہو سکتا ہے۔ بہت زیادہ سطح پر فوری طبی توجہ ضروری ہے۔",
+      "low": "کم پوٹاشیم سے کمزوری، اینٹھن اور دل کی بے ترتیب دھڑکن ہو سکتی ہے۔ الٹی، دست اور پیشاب آور گولیاں عام وجوہات ہیں۔ بہت کم سطح پر فوری علاج ضروری ہے۔",
+      "brain": "پوٹاشیم جیسے الیکٹرولائٹس اعصابی سگنلز کو چالو رکھتے ہیں۔ بڑا عدم توازن کمزوری یا الجھن پیدا کر سکتا ہے، جو درست ہونے پر بہتر ہو جاتی ہے۔",
+      "actions": [
+        "ڈاکٹر کے مشورے کے بغیر پوٹاشیم سپلیمنٹ یا نمک کے متبادل نہ لیں۔",
+        "پوچھیں کہ کیا نتیجے کی تصدیق کے لیے ٹیسٹ دہرانا چاہیے۔"
+      ],
+      "questions": [
+        "کیا یہ نتیجہ قابلِ اعتماد ہے یا دہرانا چاہیے؟",
+        "کیا میری کوئی دوا میرے پوٹاشیم پر اثر ڈال رہی ہے؟"
+      ]
+    }
+  }
+}

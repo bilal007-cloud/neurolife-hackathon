@@ -1,0 +1,63 @@
+{
+  "id": "ldl",
+  "title": "LDL cholesterol",
+  "kind": "analyte",
+  "sources": [
+    {
+      "name": "MedlinePlus: Cholesterol Levels",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    },
+    {
+      "name": "Lancet Commission on dementia prevention, intervention and care (2024)",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01296-0/fulltext"
+    }
+  ],
+  "reviewed": {
+    "status": "pending-medical-advisor",
+    "date": null
+  },
+  "text": {
+    "en": {
+      "about": "LDL is often called 'bad' cholesterol because it can build up in the walls of your arteries.",
+      "high": "A high LDL raises the risk of heart disease and stroke. Your target depends on your overall risk, which your doctor can work out.",
+      "low": "A low LDL is generally considered good for heart health.",
+      "brain": "The 2024 Lancet Commission added high LDL cholesterol in midlife to its list of modifiable dementia risk factors.",
+      "actions": [
+        "Limit fried food, processed meat and foods high in saturated fat.",
+        "Ask your doctor whether diet changes alone are enough or medicine might help."
+      ],
+      "questions": [
+        "What LDL target is right for me?",
+        "Would a statin or other treatment be appropriate for me?"
+      ]
+    },
+    "ms": {
+      "about": "LDL sering dipanggil kolesterol 'jahat' kerana ia boleh terkumpul pada dinding arteri.",
+      "high": "LDL yang tinggi meningkatkan risiko penyakit jantung dan strok. Sasaran anda bergantung pada risiko keseluruhan, yang boleh dikira oleh doktor.",
+      "low": "LDL yang rendah secara amnya dianggap baik untuk kesihatan jantung.",
+      "brain": "Suruhanjaya Lancet 2024 menambah kolesterol LDL yang tinggi pada usia pertengahan ke dalam senarai faktor risiko demensia yang boleh diubah.",
+      "actions": [
+        "Hadkan makanan bergoreng, daging diproses dan makanan tinggi lemak tepu.",
+        "Tanya doktor sama ada perubahan diet sudah memadai atau ubat mungkin membantu."
+      ],
+      "questions": [
+        "Apakah sasaran LDL yang sesuai untuk saya?",
+        "Adakah statin atau rawatan lain sesuai untuk saya?"
+      ]
+    },
+    "ur": {
+      "about": "LDL کو اکثر 'برا' کولیسٹرول کہا جاتا ہے کیونکہ یہ شریانوں کی دیواروں میں جمع ہو سکتا ہے۔",
+      "high": "زیادہ LDL دل کی بیماری اور فالج کا خطرہ بڑھاتا ہے۔ آپ کا ہدف آپ کے مجموعی خطرے پر منحصر ہے، جسے ڈاکٹر طے کر سکتا ہے۔",
+      "low": "کم LDL عام طور پر دل کی صحت کے لیے اچھا سمجھا جاتا ہے۔",
+      "brain": "2024 کے لینسٹ کمیشن نے درمیانی عمر میں زیادہ LDL کولیسٹرول کو ڈیمنشیا کے قابلِ تبدیل خطرات کی فہرست میں شامل کیا۔",
+      "actions": [
+        "تلی ہوئی چیزیں، پراسیس شدہ گوشت اور زیادہ چکنائی والی غذائیں کم کریں۔",
+        "ڈاکٹر سے پوچھیں کہ کیا صرف غذا کی تبدیلی کافی ہے یا دوا مدد کر سکتی ہے۔"
+      ],
+      "questions": [
+        "میرے لیے LDL کا صحیح ہدف کیا ہے؟",
+        "کیا میرے لیے اسٹیٹن یا کوئی اور علاج مناسب ہوگا؟"
+      ]
+    }
+  }
+}

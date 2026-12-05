@@ -1,0 +1,84 @@
+{
+  "file": "eval_015.pdf",
+  "collected_on": "2025-02-20",
+  "values": [
+    {
+      "analyte_key": "crp",
+      "value": 5.6,
+      "unit": "mg/L",
+      "range": "< 5.0"
+    },
+    {
+      "analyte_key": "glucose_fasting",
+      "value": 94.0,
+      "unit": "mg/dL",
+      "range": "70 - 99"
+    },
+    {
+      "analyte_key": "hba1c",
+      "value": 5.5,
+      "unit": "%",
+      "range": "4.0 - 5.6"
+    },
+    {
+      "analyte_key": "free_t4",
+      "value": 1.85,
+      "unit": "ng/dL",
+      "range": "0.80 - 1.80"
+    },
+    {
+      "analyte_key": "vitamin_d",
+      "value": 29.0,
+      "unit": "ng/mL",
+      "range": "30 - 100"
+    },
+    {
+      "analyte_key": "alt",
+      "value": 59.0,
+      "unit": "U/L",
+      "range": "7 - 56"
+    },
+    {
+      "analyte_key": "ldl",
+      "value": 56.0,
+      "unit": "mg/dL",
+      "range": "< 100"
+    },
+    {
+      "analyte_key": "folate",
+      "value": 4.0,
+      "unit": "ng/mL",
+      "range": "3.0 - 20.0"
+    },
+    {
+      "analyte_key": "hdl",
+      "value": 50.0,
+      "unit": "mg/dL",
+      "range": "> 40"
+    },
+    {
+      "analyte_key": "potassium",
+      "value": 5.9,
+      "unit": "mmol/L",
+      "range": "3.5 - 5.1"
+    },
+    {
+      "analyte_key": "creatinine",
+      "value": 0.65,
+      "unit": "mg/dL",
+      "range": "0.60 - 1.10"
+    },
+    {
+      "analyte_key": "vitamin_b12",
+      "value": 969.0,
+      "unit": "pg/mL",
+      "range": "200 - 900"
+    },
+    {
+      "analyte_key": "egfr",
+      "value": 165.0,
+      "unit": "mL/min/1.73m2",
+      "range": "> 60"
+    }
+  ]
+}
