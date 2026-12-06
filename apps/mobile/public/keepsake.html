@@ -49,6 +49,8 @@
   @media (max-width:860px){ .how { grid-template-columns:1fr; } }
   .how div { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px; color:var(--sub); font-size:14px; line-height:1.5; }
   .how b { color:var(--ink); display:block; margin-bottom:4px; font-size:15px; }
+  .facts { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; padding:0; }
+  .facts span { font-size:12.5px; font-weight:600; padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid var(--line); color:var(--ink); }
   footer { margin-top:30px; color:var(--sub); font-size:12.5px; line-height:1.6; }
 </style>
 </head>
@@ -60,7 +62,8 @@
   </header>
 
   <h1>A brain-health keepsake you can hold</h1>
-  <p class="lead">NeuroLife turns Aishah's own check-ins into a colour-coded 3D brain map. We sent that map to Hi3D through its MCP connector, and Hi3D turned the picture into a print-ready 3D model: a bedside keepsake that shows a parent's progress.</p>
+  <p class="lead">NeuroLife turns Aishah's own check-ins (memory tasks, voice, sleep, activity and lab results) into a colour-coded 3D brain map, built for Malaysia's ageing population. Our AI agent (Claude Code) sent that map to Hi3D through the Hi3D MCP server, and Hi3D's image-to-3D model turned it into a textured, print-ready 3D model: a bedside keepsake that shows a parent's progress.</p>
+  <p class="facts"><span>Hi3D image-to-3D · textured</span><span>Made through the Hi3D MCP server by Claude Code</span><span>Compressed 30 MB → 2 MB, loads in about a second</span></p>
 
   <div class="grid">
     <div class="card src">
@@ -83,7 +86,7 @@
 
   <div class="how">
     <div><b>1 · Check in</b>Short thinking tasks, a voice check-in, sleep, activity and lab results colour the brain map.</div>
-    <div><b>2 · Hi3D via MCP</b>An AI agent sends the brain-map image to Hi3D's image-to-3D model and collects the result.</div>
+    <div><b>2 · Hi3D via MCP</b>Claude Code, connected to the Hi3D MCP server, sends the brain-map image to Hi3D's image-to-3D model and collects the textured model. We then compressed it from 30 MB to 2 MB so it loads instantly in the browser.</div>
     <div><b>3 · Print and keep</b>The model is ready for a 3D printer: a keepsake for a parent's bedside or a family's reminder of brain-healthy habits.</div>
   </div>
 
