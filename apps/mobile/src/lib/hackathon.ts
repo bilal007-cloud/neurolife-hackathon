@@ -8,7 +8,11 @@
 export const HACKATHON = true;
 
 /** Routes that stay reachable in hackathon mode. Everything else redirects to /brain. */
-export const HACKATHON_ROUTES = ['/brain', '/legal'];
+/** True only in the static Netlify build (no server), where report upload can't work. */
+const STATIC_BUILD = process.env.EXPO_PUBLIC_STATIC_DEMO === '1';
+/** Lab-report upload (ReportLens) is shown when the backend is running, e.g. the laptop demo. */
+export const SHOW_UPLOAD = !STATIC_BUILD;
+export const HACKATHON_ROUTES = SHOW_UPLOAD ? ['/brain', '/legal', '/reports', '/report', '/prep'] : ['/brain', '/legal'];
 
 /** Static page (apps/mobile/public/keepsake.html) that shows the model made with Hi3D. */
 export const KEEPSAKE_URL = '/keepsake.html';

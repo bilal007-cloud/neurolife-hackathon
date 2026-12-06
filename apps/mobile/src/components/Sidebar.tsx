@@ -3,7 +3,7 @@ import { router, usePathname } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { HACKATHON, KEEPSAKE_URL, openKeepsake } from '@/lib/hackathon';
+import { HACKATHON, KEEPSAKE_URL, openKeepsake, SHOW_UPLOAD } from '@/lib/hackathon';
 import { useT } from '@/lib/i18n';
 import { SIDEBAR_W } from '@/lib/layout';
 import { MODULES } from '@/lib/phases';
@@ -24,6 +24,7 @@ export function Sidebar() {
   const top: Nav[] = HACKATHON ? [
     { href: '/brain', icon: 'brain', label: '3D Brain Map', match: (p) => p.startsWith('/brain') },
     { href: KEEPSAKE_URL, icon: 'cube', label: 'Hi3D keepsake', match: () => false },
+    ...(SHOW_UPLOAD ? [{ href: '/reports', icon: 'flask', label: 'Upload lab report', match: (p: string) => p.startsWith('/report') || p.startsWith('/prep') } as Nav] : []),
   ] : [
     { href: '/', icon: 'home', label: t('tabHome'), match: (p) => p === '/' },
     { href: '/brain', icon: 'brain', label: '3D Brain Map', match: (p) => p.startsWith('/brain') },
